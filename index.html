@@ -3,20 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weather App</title>
+    <title>Weather</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="container">
-        <h1>Weather App</h1>
-        <div class="search-container">
-            <input type="text" id="city-input" placeholder="Enter city name">
-            <button id="search-btn">Search</button>
+<body >
+    <main class="main-bdy">
+        <div class="container">
+            <h1>Weather</h1>
+            <div class="search-container">
+                <input type="text" id="city-input" placeholder="Enter city name">
+                <button id="search-btn" onclick="searchCity()">Search</button>
+            </div>
+            <div class="weather-info">
+               
+            </div>
         </div>
-        <div class="weather-info">
-            
-        </div>
-    </div>
+    </main>
+    <footer id="credit">
+        <p>Made with ❤️️ by Jagjeet </p>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>
